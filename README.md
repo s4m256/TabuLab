@@ -10,7 +10,7 @@ A tool for testing board configurations in math olympiad problems.
 ## Features
 
 - Create a board with a custom number of rows and columns
-- Create pieces with various colors and shapes
+- Create pieces with various colors and shapes (`Drag`)
 - Undo last piece (`Ctrl + Z`)
 - Insert characters in cells (`Shift + Click`)
 
