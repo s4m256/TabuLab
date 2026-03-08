@@ -1,4 +1,4 @@
-# Board Tester
+# TabuLab
 
 A tool for testing board configurations in math olympiad problems.
 
