@@ -1,25 +1,15 @@
 # TabuLab
 
-A tool for testing board configurations in math olympiad problems.
+An interactive board for exploring math olympiad configurations with colored pieces, cell annotations and undo.
 
-## How to use
+## What works
 
-1. Clone the repository
-2. Open `index.html` in your browser
+Create a board with chosen rows and columns, drag across cells to form a piece, choose its color, and use Shift-click to type into a cell. Ctrl+Z removes the last piece. The interaction and piece state are implemented in [script.js](script.js), using ordinary DOM elements.
 
-## Features
+## Try locally
 
-- Create a board with a custom number of rows and columns
-- Create pieces with various colors and shapes (`Drag`)
-- Undo last piece (`Ctrl + Z`)
-- Insert characters in cells (`Shift + Click`)
+Open `index.html` in a browser. No install or build is required.
 
-## In development
+Reproduce: create a 6 × 6 board, drag a piece across three cells, add a letter with Shift-click, and undo the last piece. This is a manual exploration tool, not a solver or proof checker.
 
-- Freehand drawing
-- Common colorings (row, column and checkerboard)
-- Cell numbering
-- Save boards
-- Symbols (chess pieces, etc.)
-- Show/hide grid toggle
-- Delete pieces
+Saving boards, freehand drawing and automatic colorings are not implemented. There is no automated test suite.
